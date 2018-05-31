@@ -49,3 +49,13 @@ COMMENTS
 | event_id        | integer       | not null, indexed         |
 | created_at      | date          |                           |
 | updated_at      | date          |                           |
+
+USER-EVENT JOIN
+
+| columns         | data type     | details                   |
+| --------------- | ------------- | ------------------------- |
+| id              | integer       | not null, primary key     |
+| user_id         | text          | not null,indexed          |
+| event_id        | integer       | not null, indexed         |
+| created_at      | date          |                           |
+| updated_at      | date          |                           |
