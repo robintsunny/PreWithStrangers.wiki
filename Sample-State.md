@@ -1,5 +1,7 @@
 {
+
   entities: {
+
     users: {
       1: {
         id: 1,
@@ -75,12 +77,15 @@
       }
     }
   },
+
   ui: {
     loading: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     eventForm: ["Fields cannot be blank"],
   },
+
   session: { id: 57 }
 }
