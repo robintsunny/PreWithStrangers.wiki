@@ -1,1 +1,45 @@
-.
+USERS
+
+| columns         | data type     | details                   |
+| --------------- | ------------- | ------------------------- |
+| id              | integer       | not null, primary key     |
+| username        | string        | not null, indexed, unique |
+| password_digest | string        | not null                  |
+| session_token   | string        | not null, indexed, unique |
+| hometown        | string        |                           |
+| created_at      | date          |                           |
+| updated_at      | date          |                           |
+
+CITIES
+
+| columns         | data type     | details                   |
+| --------------- | ------------- | ------------------------- |
+| id              | integer       | not null, primary key     |
+| name            | string        | not null, indexed, unique |
+| created_at      | date          |                           |
+| updated_at      | date          |                           |
+
+EVENTS
+
+| columns         | data type     | details                   |
+| --------------- | ------------- | ------------------------- |
+| id              | integer       | not null, primary key     |
+| name            | string        | not null                  |
+| date            | string        | not null                  |
+| time            | string        | not null                  |
+| address         | string        | not null                  |
+| city_id         | string        | not null, indexed         |
+| host_id         | integer       | not null, indexed         |
+| created_at      | date          |                           |
+| updated_at      | date          |                           |
+
+COMMENTS
+
+| columns         | data type     | details                   |
+| --------------- | ------------- | ------------------------- |
+| id              | integer       | not null, primary key     |
+| body            | text          | not null                  |
+| author_id       | integer       | not null, indexed         |
+| event_id        | integer       | not null, indexed         |
+| created_at      | date          |                           |
+| updated_at      | date          |                           |
