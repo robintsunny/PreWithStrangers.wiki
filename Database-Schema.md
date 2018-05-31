@@ -6,7 +6,7 @@ USERS
 | username        | string        | not null, indexed, unique |
 | password_digest | string        | not null                  |
 | session_token   | string        | not null, indexed, unique |
-| hometown        | string        |                           |
+| hometown_id     | integer       |                           |
 | created_at      | date          |                           |
 | updated_at      | date          |                           |
 
