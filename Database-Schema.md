@@ -10,6 +10,8 @@ USERS
 | created_at      | date          |                           |
 | updated_at      | date          |                           |
 
+
+
 CITIES
 
 | columns         | data type     | details                   |
@@ -18,6 +20,8 @@ CITIES
 | name            | string        | not null, indexed, unique |
 | created_at      | date          |                           |
 | updated_at      | date          |                           |
+
+
 
 EVENTS
 
@@ -32,6 +36,8 @@ EVENTS
 | host_id         | integer       | not null, indexed         |
 | created_at      | date          |                           |
 | updated_at      | date          |                           |
+
+
 
 COMMENTS
 
