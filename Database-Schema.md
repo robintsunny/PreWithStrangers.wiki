@@ -29,6 +29,7 @@ EVENTS
 | --------------- | ------------- | ------------------------- |
 | id              | integer       | not null, primary key     |
 | name            | string        | not null                  |
+| description     | text          | not null                  |
 | date            | string        | not null                  |
 | time            | string        | not null                  |
 | address         | string        | not null                  |
