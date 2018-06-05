@@ -51,3 +51,5 @@
 | `event_id`      | integer       | not null, indexed         |
 | `created_at`    | datetime      |                           |
 | `updated_at`    | datetime      |                           |
+* index on `user_id` to `users` table
+* index on `event_id` to `events` table
