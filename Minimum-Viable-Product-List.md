@@ -29,4 +29,5 @@ PreworkoutWithStranger, a TeaWithStrangers clone, is an application that connect
 ### 7. A production README
 
 
-### 8. Google Map API showing events based on location
+### Bonus 
+* Google Map API showing events based on location
