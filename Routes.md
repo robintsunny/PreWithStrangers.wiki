@@ -1,7 +1,21 @@
-/login
-/signup
-/feed - events in your hometown if hometown is set
-/users/:userId - user profile
+# **Routes**
+
+## HTML
+* `GET / StaticPagesController#root`
+
+## API Endpoints
+### **`users`**
+* `GET /api/users` - returns _______
+* `POST /api/users` - sign up
+
+### **`session`**
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
+### **`cities`**
+* `GET /api/cities` - returns collection of cities
+* `POST /api/cities/:city_id` - returns specific city with 
+
 
 /cities - what cities the app functions in 
 /cities/:city_id - specific city
