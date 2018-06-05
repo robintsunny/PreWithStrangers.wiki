@@ -1,7 +1,7 @@
+```JS
 {
 
   entities: {
-
     users: {
       1: {
         id: 1,
@@ -47,8 +47,8 @@
     events: {
       11: {
         id: 11,
-        name: "Crossfit",
-        description: "Working on Flexibility"
+        name: "King Slaying",
+        description: "Bite the hand the feeds you"
         date: "23-05-2018",
         time: "1800",
         address: "123 Blackout Dr",
@@ -89,3 +89,4 @@
 
   session: { id: 57 }
 }
+```JS
