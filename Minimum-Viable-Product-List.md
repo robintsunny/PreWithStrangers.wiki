@@ -1,4 +1,4 @@
-PreworkoutWithStranger, a TeaWithStrangers clone, is an application that connects users to other users through locally hosted events.
+PreworkoutWithStranger, a TeaWithStrangers clone, is an application that connects fitness enthusiasts to each other through locally hosted events.
 
 
 ### 1. Hosting on Heroku
