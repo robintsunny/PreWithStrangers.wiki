@@ -14,7 +14,7 @@ PreworkoutWithStranger, a TeaWithStrangers clone, is an application that connect
 * A User can edit an event if that user is the Host of that event
 
 ### 4. Host Event
-* Users can create, update, and cancel events
+* Users can view, create, update, and cancel events
 * Users can only host events in their hometown
 
 ### 5. Join Event in your city
