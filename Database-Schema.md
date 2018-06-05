@@ -1,4 +1,4 @@
-USERS
+## **`user`**
 
 | columns           | data type     | details                   |
 | ----------------- | :-----------: | ------------------------- |
@@ -12,7 +12,7 @@ USERS
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-CITIES
+## **`cities`**
 
 | columns           | data type     | details                   |
 | ----------------- | :-------------: | ------------------------- |
@@ -23,7 +23,7 @@ CITIES
 * index on `name, unique: true`
 
 
-EVENTS
+## **`events`**
 
 | columns         | data type     | details                   |
 | --------------- | :-------------: | ------------------------- |
@@ -40,7 +40,7 @@ EVENTS
 
 
 
-COMMENTS
+## **`comments`**
 
 | columns         | data type     | details                   |
 | --------------- | :-------------: | ------------------------- |
@@ -51,7 +51,7 @@ COMMENTS
 | `created_at`      | datetime          |                           |
 | `updated_at`      | datetime          |                           |
 
-USER-EVENT JOIN
+## **`user-event join`**
 
 | columns         | data type     | details                   |
 | --------------- | :-------------: | ------------------------- |
