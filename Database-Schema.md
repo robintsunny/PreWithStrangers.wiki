@@ -35,8 +35,8 @@ EVENTS
 | `address`         | string        | not null                  |
 | `city_id`         | string        | not null, indexed         |
 | `host_id`         | integer       | not null, indexed         |
-| `created_at`      | date          |                           |
-| `updated_at`      | date          |                           |
+| `created_at`      | datetime          |                           |
+| `updated_at`      | datetime          |                           |
 
 
 
@@ -48,8 +48,8 @@ COMMENTS
 | `body`            | text          | not null                  |
 | `author_id`       | integer       | not null, indexed         |
 | `event_id`        | integer       | not null, indexed         |
-| `created_at`      | date          |                           |
-| `updated_at`      | date          |                           |
+| `created_at`      | datetime          |                           |
+| `updated_at`      | datetime          |                           |
 
 USER-EVENT JOIN
 
@@ -58,5 +58,5 @@ USER-EVENT JOIN
 | `id`              | integer       | not null, primary key     |
 | `user_id`         | text          | not null,indexed          |
 | `event_id`        | integer       | not null, indexed         |
-| `created_at`      | date          |                           |
-| `updated_at`      | date          |                           |
+| `created_at`      | datetime          |                           |
+| `updated_at`      | datetime          |                           |
