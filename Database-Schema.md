@@ -6,11 +6,12 @@
 | `username`        | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
-| `hometown_id`     | integer       |                           |
+| `hometown_id`     | integer       | not null, indexed, foreign key |
 | `created_at`      | datetime      |                           |
 | `updated_at`      | datetime      |                           |
 * index on `username, unique: true`
 * index on `session_token, unique: true`
+* index on `hometown_id` to `cities` table
 
 ## **`cities`**
 
@@ -37,26 +38,16 @@
 | `host_id`         | integer       | not null, indexed         |
 | `created_at`      | datetime          |                           |
 | `updated_at`      | datetime          |                           |
+* index on `city_id` to `cities` table
+* index on `host_id` to `users` table
 
 
-
-## **`comments`**
-
-| columns         | data type     | details                   |
-| --------------- | :-------------: | ------------------------- |
-| `id`              | integer       | not null, primary key     |
-| `body`            | text          | not null                  |
-| `author_id`       | integer       | not null, indexed         |
-| `event_id`        | integer       | not null, indexed         |
-| `created_at`      | datetime          |                           |
-| `updated_at`      | datetime          |                           |
-
-## **`user-event join`**
+## **`rsvp`**
 
 | columns         | data type     | details                   |
 | --------------- | :-------------: | ------------------------- |
-| `id`              | integer       | not null, primary key     |
-| `user_id`         | text          | not null,indexed          |
-| `event_id`        | integer       | not null, indexed         |
-| `created_at`      | datetime          |                           |
-| `updated_at`      | datetime          |                           |
+| `id`            | integer       | not null, primary key     |
+| `user_id`       | text          | not null,indexed          |
+| `event_id`      | integer       | not null, indexed         |
+| `created_at`    | datetime      |                           |
+| `updated_at`    | datetime      |                           |
