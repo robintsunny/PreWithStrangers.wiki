@@ -5,7 +5,7 @@ PreworkoutWithStrangers is designed to connect you with other iron addicts in yo
 
 # **PreworkoutWithStrangers**
 
-Live Demo (not live yet)
+[Live Demo](https://github.com/robintsunny/PreworkoutWithStrangers/wiki)
 
 
 * [Minimum Viable Product](https://github.com/robintsunny/PreworkoutWithStrangers/wiki/Minimum-Viable-Product-List)
