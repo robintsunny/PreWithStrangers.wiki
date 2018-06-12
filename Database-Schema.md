@@ -1,6 +1,6 @@
 ## **`user`**
 
-| columns           | data type     | details                   |
+| **columns**           | **data type**     | **details**                   |
 | ----------------- | :-----------: | ------------------------- |
 | `id`              | integer       | not null, primary key     |
 | `username`        | string        | not null, indexed, unique |
@@ -15,7 +15,7 @@
 
 ## **`cities`**
 
-| columns           | data type     | details                   |
+| **columns**           | **data type**     | **details**                   |
 | ----------------- | :-------------: | ------------------------- |
 | `id`              | integer       | not null, primary key     |
 | `name`            | string        | not null, indexed, unique |
@@ -26,7 +26,7 @@
 
 ## **`events`**
 
-| columns         | data type     | details                   |
+| **columns**         | **data type**     | **details**                   |
 | --------------- | :-------------: | ------------------------- |
 | `id`              | integer       | not null, primary key     |
 | `name`            | string        | not null                  |
@@ -44,7 +44,7 @@
 
 ## **`rsvp`**
 
-| columns         | data type     | details                   |
+| **columns**         | **data type**     | **details**                   |
 | --------------- | :-------------: | ------------------------- |
 | `id`            | integer       | not null, primary key     |
 | `user_id`       | text          | not null,indexed          |
