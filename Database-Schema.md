@@ -31,8 +31,8 @@
 | `id`              | integer       | not null, primary key     |
 | `name`            | string        | not null                  |
 | `description`     | text          | not null                  |
-| `date`            | string        | not null                  |
-| `time`            | string        | not null                  |
+| `date`            | datetime        | not null                  |
+| `time`            | datetime        | not null                  |
 | `address`         | string        | not null                  |
 | `city_id`         | string        | not null, indexed         |
 | `host_id`         | integer       | not null, indexed         |
